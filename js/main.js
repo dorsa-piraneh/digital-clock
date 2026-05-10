@@ -18,7 +18,7 @@ const formatToggle = document.querySelector('#format-toggle');
 ======================================================================================== */
 
 const monthsOfTheYear = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-const daysOfTheWeek = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const daysOfTheWeek = ['Sunday' , 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday',];
 
 let is24Format = false;
 /* ========================================================================================
@@ -47,7 +47,7 @@ const updateClock = () => {
 
   // Date
   month.textContent = `${monthsOfTheYear[now.getMonth()]},`;
-  dayOfWeek.textContent = daysOfTheWeek[now.getDay() - 1];
+  dayOfWeek.textContent = daysOfTheWeek[now.getDay()];
   dayOfMonth.textContent = now.getDate();
 };
 
