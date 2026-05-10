@@ -11,7 +11,7 @@ https://dorsa-piraneh.github.io/digital-clock/
 
 ## Screenshots
 
-![TodoList Screenshot](./assets/images/Screenshot.png)
+![Digital Clock Screenshot](./assets/images/Screenshot.png)
 
 
 ## Features
